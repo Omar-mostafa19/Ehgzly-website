@@ -1,0 +1,35 @@
+.register-photo {
+  background: url('https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800') center/cover;
+}
+
+.facebook-icon {
+  color: #1877F2;
+  font-weight: bold;
+  font-size: 18px;
+  margin-right: 4px;
+}
+
+.password-strength {
+      height: 4px;
+      background: var(--border);
+      border-radius: 2px;
+      margin-top: 8px;
+      overflow: hidden;
+      display: flex;
+      gap: 2px;
+    }
+
+    .strength-bar {
+      height: 100%;
+      flex: 1;
+      transition: var(--transition);
+      background: transparent;
+    }
+
+    .strength-text {
+      font-size: 12px;
+      margin-top: 4px;
+      text-align: right;
+      color: var(--text-muted);
+    }
+

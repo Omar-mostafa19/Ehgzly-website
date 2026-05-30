@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="fade-in">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand" >
+      <img src="logoo1.png" alt="EHGZLY Logo" >
+      <span class="brand-name">EHGZLY</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="padel.html">Padel</a></li>
+      <li><a href="football.html">Football</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="profile.html" class="nav-avatar" id="userAvatar" >👤 <span
+          id="navUserName"></span></a>
+      <a href="booking.html" class="btn btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+  <div class="page-container page-top-24">
+    <div class="dashboard-grid">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <a href="dashboard.html" class="sidebar-link active">
+          <span class="icon">📊</span> Dashboard
+        </a>
+        <a href="booking.html" class="sidebar-link">
+          <span class="icon">📅</span> Book Court
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <span class="icon">👤</span> My Profile
+        </a>
+        <a href="points.html" class="sidebar-link">
+          <span class="icon">🎯</span> Points & Badges
+        </a>
+        <a href="leaderboard.html" class="sidebar-link">
+          <span class="icon">🏆</span> Leaderboard
+        </a>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <div class="dashboard-header">
+          <div>
+            <h1>Dashboard</h1>
+            <p class="dashboard-welcome">Welcome back, <span id="welcomeName">Player</span>!
+            </p>
+          </div>
+          <div class="tier-badge dashboard-tier" id="dashTierBadge">
+            🥈 Silver Member
+          </div>
+        </div>
+
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon stat-icon-green">📅</div>
+            <div class="stat-info">
+              <div class="stat-number" id="upcomingCount">0</div>
+              <div class="stat-label">Upcoming Bookings</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon stat-icon-gold">🏆</div>
+            <div class="stat-info">
+              <div class="stat-number" id="totalPoints">0</div>
+              <div class="stat-label">Total Points</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon stat-icon-blue">🎾</div>
+            <div class="stat-info">
+              <div class="stat-number" id="totalBookings">0</div>
+              <div class="stat-label">Courts Booked</div>
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-icon stat-icon-red">🔥</div>
+            <div class="stat-info">
+              <div class="stat-number" id="streak">0</div>
+              <div class="stat-label">Day Streak</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Next Booking & Action -->
+        <div class="booking-actions-grid">
+          <div class="action-card">
+            <div class="flex-between-center mb-16">
+              <h3>Next Booking</h3>
+              <a href="profile.html" class="dashboard-link">View All</a>
+            </div>
+
+            <div id="nextBookingContainer">
+              <p class="empty-booking-text mb-16">You don't have any upcoming
+                bookings.</p>
+              <a href="booking.html" class="btn btn-outline">Book a Court</a>
+            </div>
+          </div>
+
+          <div class="action-card quick-book-card">
+            <div class="quick-book-icon">🎾</div>
+            <h3 class="mb-8">Quick Book</h3>
+            <p class="empty-booking-text mb-16">Ready for your next match?</p>
+            <a href="booking.html" class="btn btn-primary btn-full">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Activity Feed -->
+        <div class="activity-feed">
+          <h3 class="mb-16">Recent Activity</h3>
+          <ul class="activity-list" id="activityList">
+            <!-- Populated by JS -->
+          </ul>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+
+</html>
+
+
+

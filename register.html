@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Sign Up</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="register.css">
+</head>
+
+<body class="auth-page fade-in">
+  <div class="auth-container">
+
+    <!-- LEFT: Photo Panel -->
+    <div class="auth-photo register-photo">
+      <a href="index.html" class="auth-logo">
+        <img src="logoo1.png" alt="EHGZLY Logo" >
+        <span>EHGZLY</span>
+      </a>
+    </div>
+
+    <!-- RIGHT: Form Panel -->
+    <div class="auth-form-panel">
+      <div class="auth-form-inner">
+        <a href="index.html" class="auth-brand-mobile">
+          <img src="logoo1.png" alt="EHGZLY Logo" >
+          <span class="brand-name">EHGZLY</span>
+        </a>
+        <h1>Create Account</h1>
+        <p class="auth-subtitle">Join the ultimate sports community</p>
+
+        <form id="registerForm" novalidate>
+          <div class="form-group">
+            <label>Full Name</label>
+            <div class="input-wrapper">
+              <span class="input-icon">👤</span>
+              <input type="text" id="name" placeholder="Ahmed Hassan" required>
+            </div>
+            <span class="error-msg" id="nameError"></span>
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <div class="input-wrapper">
+              <span class="input-icon">✉️</span>
+              <input type="email" id="email" placeholder="you@example.com" required>
+            </div>
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-group mb-24">
+            <label>Password</label>
+            <div class="input-wrapper">
+              <span class="input-icon">🔒</span>
+              <input type="password" id="password" placeholder="••••••••••" required>
+              <button type="button" class="toggle-password" id="togglePasswordBtn">👁</button>
+            </div>
+            <div class="password-strength">
+              <div class="strength-bar" id="str1"></div>
+              <div class="strength-bar" id="str2"></div>
+              <div class="strength-bar" id="str3"></div>
+            </div>
+            <div class="strength-text" id="strText">Password strength</div>
+            <span class="error-msg" id="passwordError"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" id="registerBtn">
+            Create Account
+          </button>
+        </form>
+
+        <div class="divider"><span>Or continue with</span></div>
+
+        <div class="social-btns">
+          <button class="btn btn-outline social-btn" type="button">
+            <img src="https://www.google.com/favicon.ico" width="18" alt="Google"> Google
+          </button>
+          <button class="btn btn-outline social-btn" type="button">
+            <span class="facebook-icon">f</span> Facebook
+          </button>
+        </div>
+
+        <p class="auth-switch">Already have an account? <a href="login.html">Sign in instead</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="register.js"></script>
+</body>
+
+</html>
+
+
+

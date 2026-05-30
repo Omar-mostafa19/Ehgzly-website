@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Book a Court</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="booking.css">
+</head>
+
+<body class="fade-in booking-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand" >
+      <img src="logoo1.png" alt="EHGZLY Logo" >
+      <span class="brand-name">EHGZLY</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="padel.html">Padel</a></li>
+      <li><a href="football.html">Football</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="profile.html" class="nav-avatar" id="userAvatar" >👤 <span
+          id="navUserName"></span></a>
+      <a href="dashboard.html" class="btn btn-outline">Dashboard</a>
+    </div>
+  </nav>
+
+  <div class="page-container page-top-40">
+    <div class="booking-container">
+
+      <!-- Step Indicator -->
+      <div class="step-indicator">
+        <div class="step-line">
+          <div class="step-line-fill" id="stepLineFill"></div>
+        </div>
+        <div class="step active" id="step1-ind"><span>1</span>
+          <div class="step-text">Select Time</div>
+        </div>
+        <div class="step" id="step2-ind"><span>2</span>
+          <div class="step-text">Choose Court</div>
+        </div>
+        <div class="step" id="step3-ind"><span>3</span>
+          <div class="step-text">Confirm</div>
+        </div>
+      </div>
+
+      <!-- Step 1: Sport & Time -->
+      <div class="wizard-step-content active" id="step1">
+        <h2 class="mb-24">When do you want to play?</h2>
+
+        <span class="form-label">Sport</span>
+        <div class="toggle-group" id="sportToggle">
+          <button class="toggle-btn active" data-sport="padel">🎾 Padel</button>
+          <button class="toggle-btn" data-sport="football">⚽ Football</button>
+        </div>
+
+        <span class="form-label">Date</span>
+        <div class="date-strip" id="dateStrip">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="flex-between-center mb-12">
+          <span class="form-label">Time</span>
+          <span class="time-header-note">Available slots</span>
+        </div>
+        <div class="time-grid" id="timeGrid">
+          <!-- Populated by JS -->
+        </div>
+
+        <span class="form-label">Duration</span>
+        <div class="duration-group" id="durationToggle">
+          <button class="btn btn-outline active" data-duration="60">60 Min</button>
+          <button class="btn btn-outline" data-duration="90">90 Min</button>
+          <button class="btn btn-outline" data-duration="120">120 Min</button>
+        </div>
+
+        <div class="wizard-actions wizard-actions-end">
+          <button class="btn btn-primary" id="btnNext1" disabled>Continue <span
+              class="ml-8">→</span></button>
+        </div>
+      </div>
+
+      <!-- Step 2: Choose Court -->
+      <div class="wizard-step-content" id="step2">
+        <h2 class="mb-8">Select a Court</h2>
+        <p class="text-muted mb-24" id="step2Sub">Showing available padel courts for Thu,
+          Oct 24 at 18:00.</p>
+
+        <div class="court-list" id="courtList">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="wizard-actions">
+          <button class="btn btn-outline" id="btnBack2">← Back</button>
+          <button class="btn btn-primary" id="btnNext2" disabled>Continue <span
+              class="ml-8">→</span></button>
+        </div>
+      </div>
+
+      <!-- Step 3: Summary -->
+      <div class="wizard-step-content" id="step3">
+        <h2 class="mb-24">Booking Summary</h2>
+
+        <div class="summary-card">
+          <div class="summary-item">
+            <span class="summary-label">Sport</span>
+            <span class="summary-value" id="sumSport">Padel</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Date</span>
+            <span class="summary-value" id="sumDate">Thu, Oct 24, 2026</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Time</span>
+            <span class="summary-value" id="sumTime">18:00 (60 min)</span>
+          </div>
+          <div class="summary-item">
+            <span class="summary-label">Court</span>
+            <span class="summary-value" id="sumCourt">Court A1</span>
+          </div>
+        </div>
+
+        <span class="form-label">Have a promo code?</span>
+        <div class="promo-box">
+          <input type="text" id="promoCode" placeholder="Enter code (e.g. PLAY20)">
+          <button class="btn btn-outline coupon-apply-btn" id="applyPromoBtn">Apply</button>
+        </div>
+
+        <div class="total-box">
+          <div class="total-label">Total to pay</div>
+          <div class="total-price">
+            <span class="discount-price" id="discountDisplay" >300</span>
+            <span id="finalPrice">300</span> <span>EGP</span>
+          </div>
+        </div>
+
+        <div class="wizard-actions">
+          <button class="btn btn-outline" id="btnBack3">← Back</button>
+          <button class="btn btn-primary" id="btnProceedPayment">Proceed to Payment <span
+              class="ml-8">💳</span></button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="booking.js"></script>
+</body>
+
+</html>
+
+
+

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Payment</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="payment.css">
+</head>
+
+<body class="fade-in payment-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand" >
+      <img src="logoo1.png" alt="EHGZLY Logo" >
+      <span class="brand-name">EHGZLY</span>
+    </a>
+    <div class="nav-actions">
+      <a href="booking.html" class="btn btn-outline">Cancel</a>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <div class="payment-container" id="paymentMain">
+
+      <h2 class="mb-24 text-center">Complete Payment</h2>
+
+      <div class="order-summary">
+        <div class="summary-row">
+          <span class="payment-summary-detail" id="sumDetails">Court A1 — Padel</span>
+          <span id="sumTime">Oct 24, 18:00</span>
+        </div>
+        <div class="summary-row total">
+          <span>Total</span>
+          <span><span id="sumTotal">300</span> EGP</span>
+        </div>
+      </div>
+
+      <div class="payment-methods">
+        <button class="method-tab active" data-method="card" id="tab-card">💳 Card</button>
+        <button class="method-tab" data-method="wallet" id="tab-wallet">📱 Wallet</button>
+        <button class="method-tab" data-method="points" id="tab-points">🎯 Points</button>
+      </div>
+
+      <!-- Card Form -->
+      <form id="cardForm" class="payment-form active">
+        <label class="form-label">Card Number</label>
+        <input type="text" class="input-field" id="cardNum" placeholder="0000 0000 0000 0000" maxlength="19" required>
+
+        <label class="form-label">Name on Card</label>
+        <input type="text" class="input-field" placeholder="AHMED HASSAN" required>
+
+        <div class="form-row">
+          <div>
+            <label class="form-label">Expiry Date</label>
+            <input type="text" class="input-field" placeholder="MM/YY" maxlength="5" id="cardExp" required>
+          </div>
+          <div>
+            <label class="form-label">CVV</label>
+            <input type="password" class="input-field" placeholder="123" maxlength="4" required>
+          </div>
+        </div>
+
+        <div class="save-card-row">
+          <input type="checkbox" id="saveCard" checked>
+          <label for="saveCard" class="save-card-label">Save card for future bookings</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" id="payBtnCard">Pay <span id="btnAmount">300</span>
+          EGP</button>
+      </form>
+
+      <!-- Wallet Form -->
+      <form id="walletForm" class="payment-form">
+        <div class="mobile-wallet-wrap">
+          <p class="mobile-wallet-copy">Pay securely with your mobile
+            wallet (Vodafone Cash, Instapay, etc.)</p>
+        </div>
+
+        <label class="form-label">Mobile Number</label>
+        <input type="tel" class="input-field" placeholder="010 0000 0000" maxlength="11" required>
+
+        <button type="submit" class="btn btn-primary btn-full" id="payBtnWallet">Send Request via Wallet</button>
+      </form>
+
+      <!-- Points Form -->
+      <form id="pointsForm" class="payment-form">
+        <div class="points-info">
+          <p class="balance-label">Available Balance</p>
+          <div class="points-balance" id="pointsAvailable">1,230 pts</div>
+
+          <div class="points-needed">
+            Cost: <span id="pointsCost">3,000</span> pts
+          </div>
+
+          <div class="points-error" id="pointsError">
+            Insufficient points. You need <span id="pointsShort">1,770</span> more points. <br>
+            <a href="points.html"
+              class="points-link">Earn more points</a>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" id="payBtnPoints">Pay with Points</button>
+      </form>
+
+    </div>
+
+    <!-- Success Screen -->
+    <div id="successScreen">
+      <div class="success-icon">✅</div>
+      <h2>Booking Confirmed! 🎉</h2>
+      <p class="success-copy">Your court has been reserved successfully.</p>
+
+      <div class="booking-ref">Ref: <strong id="refNumber">EHG-123456</strong></div>
+
+      <div class="points-earned">
+        <span class="points-badge">+<span id="earnedPointsAmt">0</span> pts earned!</span>
+      </div>
+
+      <div class="success-actions">
+        <a href="dashboard.html" class="btn btn-primary">View Dashboard</a>
+        <a href="booking.html" class="btn btn-outline">Book Another</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="payment.js"></script>
+</body>
+
+</html>
+
+
+

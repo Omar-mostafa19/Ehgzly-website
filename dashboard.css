@@ -1,0 +1,214 @@
+.dashboard-welcome {
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.dashboard-tier {
+  background: var(--bg-light);
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid var(--border);
+}
+
+.stat-icon-green {
+  background: #DCFCE7;
+}
+
+.stat-icon-gold {
+  background: #FEF9C3;
+}
+
+.stat-icon-blue {
+  background: #DBEAFE;
+}
+
+.stat-icon-red {
+  background: #FEE2E2;
+}
+
+.dashboard-link {
+  font-size: 14px;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.empty-booking-text,
+.quick-book-copy {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.quick-book-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.quick-book-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.action-buttons {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.action-btn-small {
+  font-size: 13px;
+  padding: 8px 16px;
+}
+
+.action-btn-danger {
+  color: var(--red);
+  border-color: #fca5a5;
+}
+
+/* Dashboard Specific Styles */
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 24px;
+    }
+
+    .dashboard-header h1 {
+      font-size: 28px;
+    }
+
+    .booking-actions-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+
+    .action-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .action-card h3 {
+      margin-bottom: 16px;
+      font-size: 18px;
+    }
+
+    .next-booking-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--bg-light);
+      padding: 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    .next-booking-date {
+      background: white;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      min-width: 80px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nb-day {
+      font-size: 24px;
+      font-weight: 700;
+      font-family: 'Syne', sans-serif;
+      color: var(--green-dark);
+      line-height: 1;
+    }
+
+    .nb-month {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .next-booking-info h4 {
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+
+    .next-booking-info p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .activity-feed {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .activity-list {
+      list-style: none;
+    }
+
+    .activity-item {
+      display: flex;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .activity-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .activity-icon {
+      font-size: 20px;
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-full);
+      background: var(--bg-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .activity-content {
+      flex: 1;
+    }
+
+    .activity-title {
+      font-weight: 500;
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    .activity-meta {
+      display: flex;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .activity-points {
+      color: var(--green);
+      font-weight: 600;
+    }
+
+    @media(max-width: 768px) {
+      .booking-actions-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+    }
+

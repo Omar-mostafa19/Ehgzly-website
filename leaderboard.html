@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Leaderboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="leaderboard.css">
+</head>
+
+<body class="fade-in leaderboard-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand" >
+      <img src="logoo1.png" alt="EHGZLY Logo" >
+      <span class="brand-name">EHGZLY</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="padel.html">Padel</a></li>
+      <li><a href="football.html">Football</a></li>
+      <li><a href="leaderboard.html" class="active">Leaderboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="profile.html" class="nav-avatar" id="userAvatar" >👤 <span
+          id="navUserName"></span></a>
+      <a href="booking.html" class="btn btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+  <div class="page-container">
+
+    <div class="leaderboard-header">
+      <h1>🏆 Leaderboard</h1>
+      <p class="leaderboard-subtitle">See how you stack up against the EHGZLY community</p>
+    </div>
+
+    <div class="filters-bar">
+      <div class="filter-group" id="timeFilters">
+        <button class="filter-btn" data-filter="week">This Week</button>
+        <button class="filter-btn" data-filter="month">This Month</button>
+        <button class="filter-btn active" data-filter="all">All Time</button>
+      </div>
+      <div class="filter-group" id="sportFilters">
+        <button class="filter-btn active" data-filter="all">All Sports</button>
+        <button class="filter-btn" data-filter="padel">Padel</button>
+        <button class="filter-btn" data-filter="football">Football</button>
+      </div>
+    </div>
+
+    <!-- Podium -->
+    <div class="podium-section">
+      <div class="podium" id="podiumContainer">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+
+    <!-- Table -->
+    <div class="table-container">
+      <table class="leaderboard-table">
+        <thead>
+          <tr>
+            <th class="rank-cell">#</th>
+            <th>Player</th>
+            <th>Points</th>
+            <th class="hide-mobile">Tier</th>
+            <th class="hide-mobile">Bookings</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboardBody">
+          <!-- Rendered by JS -->
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <!-- Sticky Rank Bar -->
+  <div class="my-rank-bar rank-bar-hidden" id="myRankBar">
+    <div>
+      <span class="rank-label">Your Rank:</span>
+      <strong class="rank-value" id="myRank">#47</strong>
+    </div>
+    <div class="rank-points-wrap">
+      <div class="rank-points-value" id="myPoints">1,230 pts</div>
+      <div class="rank-progress" id="myProgress">340 pts to #46 ↑</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="leaderboard.js"></script>
+</body>
+
+</html>
+
+
+

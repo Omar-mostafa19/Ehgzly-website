@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EHGZLY — Points & Badges</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="points.css">
+</head>
+
+<body class="fade-in points-page">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand" >
+      <img src="logoo1.png" alt="EHGZLY Logo" >
+      <span class="brand-name">EHGZLY</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="padel.html">Padel</a></li>
+      <li><a href="football.html">Football</a></li>
+      <li><a href="leaderboard.html">Leaderboard</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="dashboard.html" class="btn btn-outline">Dashboard</a>
+      <a href="booking.html" class="btn btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+  <div class="page-container">
+    <div class="dashboard-grid">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <a href="dashboard.html" class="sidebar-link">
+          <span class="icon">📊</span> Dashboard
+        </a>
+        <a href="booking.html" class="sidebar-link">
+          <span class="icon">📅</span> Book Court
+        </a>
+        <a href="profile.html" class="sidebar-link">
+          <span class="icon">👤</span> My Profile
+        </a>
+        <a href="points.html" class="sidebar-link active">
+          <span class="icon">🎯</span> Points & Badges
+        </a>
+        <a href="leaderboard.html" class="sidebar-link">
+          <span class="icon">🏆</span> Leaderboard
+        </a>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+
+        <!-- Points Hero -->
+        <div class="points-hero">
+          <div class="points-big" id="bigPoints">0</div>
+          <div class="points-label">Total Points Balance</div>
+
+          <div class="tier-progress">
+            <div class="tier-info">
+              <span id="currentTier">🥉 Bronze</span>
+              <span id="nextTier">🥈 Silver</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="progress-text" id="progressText">500 points to Silver</div>
+          </div>
+        </div>
+
+        <!-- Tiers Table -->
+        <h2 class="section-title">Membership Tiers</h2>
+        <div class="tier-table-wrap">
+          <table class="tier-table">
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Points Required</th>
+                <th>Perks & Discounts</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="tier-bronze">🥉 Bronze</strong></td>
+                <td>0 – 499</td>
+                <td>Basic access to booking system</td>
+              </tr>
+              <tr class="tier-silver-row">
+                <td><strong class="tier-silver">🥈 Silver</strong></td>
+                <td>500 – 1,499</td>
+                <td>5% discount on all bookings</td>
+              </tr>
+              <tr>
+                <td><strong class="tier-gold">🥇 Gold</strong></td>
+                <td>1,500 – 3,999</td>
+                <td>10% discount + Priority booking access</td>
+              </tr>
+              <tr class="tier-platinum-row">
+                <td><strong class="tier-platinum">💎 Platinum</strong></td>
+                <td>4,000+</td>
+                <td>15% discount + Free cancellations + Partner perks</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Badges Grid -->
+        <div class="badges-section">
+          <div class="achievements-header">
+            <h2 class="section-title">Achievements</h2>
+            <span class="badges-count" id="badgesCount">0/8 Unlocked</span>
+          </div>
+          <div class="badges-grid" id="badgesContainer">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Points History -->
+        <h2 class="section-title mb-24">Points History</h2>
+        <div class="history-card">
+          <ul class="history-list" id="pointsHistoryList">
+            <!-- Populated by JS -->
+          </ul>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="points.js"></script>
+</body>
+
+</html>
+
+
+
